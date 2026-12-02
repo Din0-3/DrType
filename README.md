@@ -1,7 +1,7 @@
 # DrType 自動完成 + 快捷片語
 每次在診間打字的時候恨不得自己英打超快，或是又想不起那個拗口的PE該怎麼拼嗎？交給DrType!
 
-![DrType demo](docs/demo.gif)
+![DrType demo：打 fin 自動完成 Finkelstein test ()，打 deq 自動完成 De Quervain’s tenosynovitis](docs/demo-scene.gif)
 
 ## 開始使用
 
